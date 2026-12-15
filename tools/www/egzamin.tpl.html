@@ -37,7 +37,7 @@
     <div class="bolt" aria-hidden="true">!</div>
     <div class="eyebrow">Elektryka · egzamin kwalifikacyjny G1</div>
     <h1>Trening do egzaminu SEP</h1>
-    <p>Egzamin jest ustny, więc tu też: przeczytaj pytanie, odpowiedz na głos, odsłoń odpowiedź i oceń się uczciwie. Pytania i liczby pochodzą z <a href="https://github.com/kanthakdominik/elektryka" target="_blank" rel="noopener">bazy wiedzy Elektryka</a>; przy każdym jest link do tematu.</p>
+    <p>Egzamin jest ustny, więc tu też: przeczytaj pytanie, odpowiedz na głos, odsłoń odpowiedź i oceń się uczciwie. Pytania i liczby pochodzą z <a href="https://github.com/bazy-wiedzy/Elektryka" target="_blank" rel="noopener">bazy wiedzy Elektryka</a>; przy każdym jest link do tematu.</p>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="Tryb">
@@ -223,7 +223,7 @@ document.addEventListener("keydown", e => {
 function zHasha() { const h = location.hash.slice(1); zakladka(h === "liczby" ? "lic" : h === "postepy" ? "post" : "pyt", true) }
 window.addEventListener("hashchange", zHasha);
 $("#stopka").innerHTML = `${DANE.pytania.length} pytań i ${DANE.liczby.length} liczb z ${DANE.meta.tematy} tematów · stan bazy: ${DANE.meta.data} ·
-  <a href="https://github.com/kanthakdominik/elektryka/tree/main/sep" target="_blank" rel="noopener">materiały SEP w repozytorium</a> ·
-  <a href="https://github.com/kanthakdominik/elektryka/blob/main/sep/pulapki.md" target="_blank" rel="noopener">pułapki egzaminacyjne</a>`;
+  <a href="https://github.com/bazy-wiedzy/Elektryka/tree/main/sep" target="_blank" rel="noopener">materiały SEP w repozytorium</a> ·
+  <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/sep/pulapki.md" target="_blank" rel="noopener">pułapki egzaminacyjne</a>`;
 zHasha();
 </script>

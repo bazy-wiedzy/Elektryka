@@ -23,7 +23,7 @@ AUTOLINK_RE = re.compile(r"<(https?://[^>\s]+)>")
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$")
 FENCE_RE = re.compile(r"^\s*(```|~~~)")
 SKIP_DIRS = {".git", "node_modules"}
-UA = "Mozilla/5.0 (compatible; Elektryka-link-checker; +https://github.com/kanthakdominik/Elektryka)"
+UA = "Mozilla/5.0 (compatible; Elektryka-link-checker; +https://github.com/bazy-wiedzy/Elektryka)"
 
 
 def md_files():

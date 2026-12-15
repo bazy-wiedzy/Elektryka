@@ -15,7 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from baza_pytan import ROOT, pytania, liczby, tematy  # noqa: E402
 
-REPO = "https://github.com/kanthakdominik/elektryka/blob/main/"
+REPO = "https://github.com/bazy-wiedzy/Elektryka/blob/main/"
 TPL = Path(__file__).parent / "www"
 
 GREK = {"cdot": "·", "times": "×", "le": "≤", "leq": "≤", "ge": "≥", "geq": "≥", "approx": "≈", "neq": "≠",

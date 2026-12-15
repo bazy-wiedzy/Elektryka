@@ -51,7 +51,7 @@ td.lp { color: var(--muted); font-family: var(--f-mono) }
     </div>
     <div class="out"><div><span>Prąd obciążenia I<sub>B</sub></span><output id="p-i" class="num"></output></div><div><span>Najbliższe I<sub>n</sub> ≥ I<sub>B</sub></span><output id="p-in" class="num"></output></div><div><span>Szybki szacunek</span><output id="p-sz" class="num"></output></div></div>
     <div class="wzor">1f: I = P / (230·cos φ) · 3f: I = P / (√3·400·cos φ) — 1 kW ≈ 4,35 A (1f) ≈ 1,44 A/fazę (3f)</div>
-    <div class="small muted">Temat: <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/16-planowanie-obwodow/16.02-dobor-przekroju-i-zabezpieczenia-procedura-krok.md" target="_blank" rel="noopener">16.02 Dobór przekroju i zabezpieczenia</a>, <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/02-prad-przemienny-230-400/02.04-moc-czynna-bierna-i-pozorna-wspolczynnik-mocy.md" target="_blank" rel="noopener">02.04 Moc czynna, bierna i pozorna</a></div>
+    <div class="small muted">Temat: <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/16-planowanie-obwodow/16.02-dobor-przekroju-i-zabezpieczenia-procedura-krok.md" target="_blank" rel="noopener">16.02 Dobór przekroju i zabezpieczenia</a>, <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/02-prad-przemienny-230-400/02.04-moc-czynna-bierna-i-pozorna-wspolczynnik-mocy.md" target="_blank" rel="noopener">02.04 Moc czynna, bierna i pozorna</a></div>
   </section>
 
   <!-- 2. PRZEKRÓJ -->
@@ -70,7 +70,7 @@ td.lp { color: var(--muted); font-family: var(--f-mono) }
     <div class="out"><div><span>I<sub>B</sub></span><output id="s-ib" class="num"></output></div><div><span>I<sub>z</sub> przewodu</span><output id="s-iz" class="num"></output></div><div><span>Spadek ΔU</span><output id="s-du" class="num"></output></div><div><span>Min. S dla 3 %</span><output id="s-smin" class="num"></output></div></div>
     <div class="verdict" id="s-v"></div>
     <div class="wzor">ΔU% 1f = 200·P·l / (γ·S·U²) · 3f = 100·P·l / (γ·S·U²), P w W, U = 230 / 400 V, cos φ = 1</div>
-    <div class="small muted">I<sub>z</sub>: Cu, izolacja PVC, 30 °C, PN-HD 60364-5-52 (2 żyły obciążone dla 1f, 3 dla 3f). Współczynnik poprawkowy = temperatura × grupowanie (np. 2 obwody obok siebie 0,80). Dla Al tylko spadek napięcia. Tematy: <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/05-przewody-i-kable/05.04-przekroj-i-obciazalnosc-pradowa.md" target="_blank" rel="noopener">05.04</a>, <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/07-zabezpieczenia-nadpradowe/07.06-koordynacja-zabezpieczenia-z-przewodem.md" target="_blank" rel="noopener">07.06</a>, <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/16-planowanie-obwodow/16.03-sprawdzanie-spadku-napiecia.md" target="_blank" rel="noopener">16.03</a></div>
+    <div class="small muted">I<sub>z</sub>: Cu, izolacja PVC, 30 °C, PN-HD 60364-5-52 (2 żyły obciążone dla 1f, 3 dla 3f). Współczynnik poprawkowy = temperatura × grupowanie (np. 2 obwody obok siebie 0,80). Dla Al tylko spadek napięcia. Tematy: <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/05-przewody-i-kable/05.04-przekroj-i-obciazalnosc-pradowa.md" target="_blank" rel="noopener">05.04</a>, <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/07-zabezpieczenia-nadpradowe/07.06-koordynacja-zabezpieczenia-z-przewodem.md" target="_blank" rel="noopener">07.06</a>, <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/16-planowanie-obwodow/16.03-sprawdzanie-spadku-napiecia.md" target="_blank" rel="noopener">16.03</a></div>
   </section>
 
   <!-- 3. PĘTLA -->
@@ -85,7 +85,7 @@ td.lp { color: var(--muted); font-family: var(--f-mono) }
     <div class="verdict" id="z-v"></div>
     <div class="wzor">Z<sub>s</sub> ≤ U<sub>0</sub>/I<sub>a</sub>, U<sub>0</sub> = 230 V, TN, wyłączenie ≤ 0,4 s · ocena wyniku pomiaru z zapasem: Z<sub>s</sub> ≤ ⅔·U<sub>0</sub>/I<sub>a</sub></div>
     <div class="tbl"><table id="z-tab"></table></div>
-    <div class="small muted">Tematy: <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/12-ochrona-przeciwporazeniowa/12.03-warunek-skutecznosci-samoczynnego-wylaczenia.md" target="_blank" rel="noopener">12.03 Warunek samoczynnego wyłączenia</a>, <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/23-pomiary-odbiorcze-i-okresowe/23.04-impedancja-petli-zwarcia.md" target="_blank" rel="noopener">23.04 Pomiar impedancji pętli</a></div>
+    <div class="small muted">Tematy: <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/12-ochrona-przeciwporazeniowa/12.03-warunek-skutecznosci-samoczynnego-wylaczenia.md" target="_blank" rel="noopener">12.03 Warunek samoczynnego wyłączenia</a>, <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/23-pomiary-odbiorcze-i-okresowe/23.04-impedancja-petli-zwarcia.md" target="_blank" rel="noopener">23.04 Pomiar impedancji pętli</a></div>
   </section>
 
   <!-- 4. BILANS -->
@@ -100,7 +100,7 @@ td.lp { color: var(--muted); font-family: var(--f-mono) }
     </div>
     <div class="out"><div><span>Moc zainstalowana</span><output id="b-pi" class="num"></output></div><div><span>Moc szczytowa P<sub>s</sub></span><output id="b-ps" class="num"></output></div><div><span>Prąd szczytowy</span><output id="b-i" class="num"></output></div><div><span>Zabezp. przedlicznikowe</span><output id="b-zab" class="num"></output></div></div>
     <div class="verdict" id="b-v"></div>
-    <div class="small muted">Prąd liczony przy cos φ = 1 i równym rozkładzie na fazy. Zabezpieczenie przedlicznikowe dobiera operator sieci do mocy przyłączeniowej. Tematy: <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/14-od-slupa-do-gniazdka/14.05-moc-przylaczeniowa-i-taryfy.md" target="_blank" rel="noopener">14.05 Moc przyłączeniowa</a>, <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/14-od-slupa-do-gniazdka/14.04-wewnetrzna-linia-zasilajaca-wlz.md" target="_blank" rel="noopener">14.04 WLZ</a></div>
+    <div class="small muted">Prąd liczony przy cos φ = 1 i równym rozkładzie na fazy. Zabezpieczenie przedlicznikowe dobiera operator sieci do mocy przyłączeniowej. Tematy: <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/14-od-slupa-do-gniazdka/14.05-moc-przylaczeniowa-i-taryfy.md" target="_blank" rel="noopener">14.05 Moc przyłączeniowa</a>, <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/14-od-slupa-do-gniazdka/14.04-wewnetrzna-linia-zasilajaca-wlz.md" target="_blank" rel="noopener">14.04 WLZ</a></div>
   </section>
 
   <!-- 5. KOMPENSACJA -->
@@ -114,10 +114,10 @@ td.lp { color: var(--muted); font-family: var(--f-mono) }
     <div class="out"><div><span>tg φ teraz</span><output id="k-t1" class="num"></output></div><div><span>Docelowe cos φ</span><output id="k-c2" class="num"></output></div><div><span>Moc baterii Q<sub>c</sub></span><output id="k-q" class="num"></output></div><div><span>C na fazę (trójkąt, 400 V)</span><output id="k-cap" class="num"></output></div></div>
     <div class="verdict" id="k-v"></div>
     <div class="wzor">C = Q<sub>c</sub> / (3·2π·50·400²) — kondensatory połączone w trójkąt · tg φ<sub>0</sub> = 0,4 ↔ cos φ ≈ 0,93</div>
-    <div class="small muted">Energię bierną ponad tg φ<sub>0</sub> z taryfy operator nalicza dodatkowo. Tematy: <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/33-dozor/33.05-racjonalne-uzytkowanie-energii.md" target="_blank" rel="noopener">33.05 Racjonalne użytkowanie energii</a>, <a href="https://github.com/kanthakdominik/elektryka/blob/main/modules/02-prad-przemienny-230-400/02.04-moc-czynna-bierna-i-pozorna-wspolczynnik-mocy.md" target="_blank" rel="noopener">02.04</a></div>
+    <div class="small muted">Energię bierną ponad tg φ<sub>0</sub> z taryfy operator nalicza dodatkowo. Tematy: <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/33-dozor/33.05-racjonalne-uzytkowanie-energii.md" target="_blank" rel="noopener">33.05 Racjonalne użytkowanie energii</a>, <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/modules/02-prad-przemienny-230-400/02.04-moc-czynna-bierna-i-pozorna-wspolczynnik-mocy.md" target="_blank" rel="noopener">02.04</a></div>
   </section>
 
-  <footer class="foot">Kalkulatory pomagają sprawdzić rachunek, nie zastępują projektu ani pomiarów. Część bazy wiedzy <a href="https://github.com/kanthakdominik/elektryka" target="_blank" rel="noopener">Elektryka</a> · zadania z rozwiązaniami: <a href="https://github.com/kanthakdominik/elektryka/blob/main/ZADANIA.md" target="_blank" rel="noopener">ZADANIA.md</a> · trening: <a href="https://github.com/kanthakdominik/elektryka/blob/main/www/egzamin.html" target="_blank" rel="noopener">egzamin.html</a></footer>
+  <footer class="foot">Kalkulatory pomagają sprawdzić rachunek, nie zastępują projektu ani pomiarów. Część bazy wiedzy <a href="https://github.com/bazy-wiedzy/Elektryka" target="_blank" rel="noopener">Elektryka</a> · zadania z rozwiązaniami: <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/ZADANIA.md" target="_blank" rel="noopener">ZADANIA.md</a> · trening: <a href="https://github.com/bazy-wiedzy/Elektryka/blob/main/www/egzamin.html" target="_blank" rel="noopener">egzamin.html</a></footer>
 </div>
 
 <script>
